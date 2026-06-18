@@ -1,0 +1,6 @@
+{
+  "name": "Jingge AI Studio Portfolio",
+  "description": "An interactive, high-fidelity portfolio website replica of Jingge AI Studio with floating canvas particles, beautiful dual carousel slider hero, grid layout projects, and minimalist modern UX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
